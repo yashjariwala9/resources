@@ -227,83 +227,6 @@
             border-bottom: 2px solid var(--text-accent);
         }
 
-        .nav-search {
-            flex: 1;
-            max-width: 380px;
-            position: relative;
-        }
-
-        .nav-search input {
-            width: 100%;
-            padding: 0.45rem 2rem 0.45rem 0.85rem;
-            font-family: 'Inter', sans-serif;
-            font-size: 0.88rem;
-            color: var(--text-primary);
-            background: var(--bg-primary);
-            border: 1px solid var(--border-color);
-            border-radius: 6px;
-            outline: none;
-            transition: all 0.2s ease;
-        }
-
-        .nav-search input:focus {
-            border-color: var(--link-color);
-            box-shadow: 0 0 8px rgba(79, 195, 247, 0.25);
-        }
-
-        .search-clear-btn {
-            position: absolute;
-            right: 8px;
-            top: 50%;
-            transform: translateY(-50%);
-            background: none;
-            border: none;
-            color: var(--text-secondary);
-            font-size: 0.85rem;
-            cursor: pointer;
-            padding: 4px;
-            line-height: 1;
-            transition: color 0.2s ease;
-        }
-
-        .search-clear-btn:hover {
-            color: var(--text-accent);
-        }
-
-        .empty-results {
-            background: var(--bg-tertiary);
-            padding: 2.5rem;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            text-align: center;
-            margin: 2rem 0;
-        }
-
-        .empty-results p {
-            color: var(--text-secondary);
-            margin-bottom: 1rem;
-            font-size: 1rem;
-        }
-
-        .btn-reset {
-            background: var(--bg-primary);
-            border: 1px solid var(--border-color);
-            color: var(--text-secondary);
-            padding: 0.4rem 0.75rem;
-            border-radius: 6px;
-            font-family: 'Inter', sans-serif;
-            font-size: 0.82rem;
-            font-weight: 500;
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-
-        .btn-reset:hover {
-            color: var(--text-accent);
-            border-color: var(--link-color);
-            box-shadow: 0 0 8px rgba(79, 195, 247, 0.2);
-        }
-
         @media (max-width: 768px) {
             body {
                 padding: 1.5rem 1rem;
@@ -337,10 +260,6 @@
             .nav-links {
                 justify-content: center;
             }
-
-            .nav-search {
-                max-width: 100%;
-            }
         }
     </style>
 </head>
@@ -351,10 +270,6 @@
         <div class="nav-links">
             <a href="index.html" class="active">Resources</a>
         </div>
-        <div class="nav-search">
-            <input type="text" id="search-input" placeholder="Search resources..." autocomplete="off" spellcheck="false">
-            <button id="search-clear-btn" class="search-clear-btn" style="display: none;">✕</button>
-        </div>
     </nav>
 
     <h1>General Knowledge Resources</h1>
@@ -363,82 +278,109 @@
     <div class="toc" id="toc-container">
         <h3>Table of Contents</h3>
         <ul id="toc-list">
-            <li><a href="#philosophy">Philosophy & Cognitive Science</a></li>
-            <li><a href="#business">Business, Economics & Startups</a></li>
-            <li><a href="#essays">Master Essays & Narrative</a></li>
-            <li><a href="#archives">Historical & Legal Archives</a></li>
-            <li><a href="#research">Research Tools & Learning Methods</a></li>
-            <li><a href="#technology">Technology & Cybersecurity</a></li>
+            <li><a href="#philosophy">Philosophy &amp; Cognitive Science</a></li>
+            <li><a href="#personal-development">Personal Development &amp; Habits</a></li>
+            <li><a href="#business">Business, Economics &amp; Startups</a></li>
+            <li><a href="#essays">Master Essays &amp; Narrative</a></li>
+            <li><a href="#archives">Historical &amp; Legal Archives</a></li>
+            <li><a href="#science">Science &amp; Natural History</a></li>
+            <li><a href="#research">Research Tools &amp; Learning Methods</a></li>
+            <li><a href="#spirituality">Spirituality &amp; Sacred Texts</a></li>
+            <li><a href="#technology">Technology &amp; Cybersecurity</a></li>
         </ul>
     </div>
 
     <!-- SECTIONS CONTAINER -->
     <main id="sections-container">
-        <h2 id="philosophy">Philosophy & Cognitive Science</h2>
+        <h2 id="philosophy">Philosophy &amp; Cognitive Science</h2>
         <ol class="two-column-list">
-            <li><a href="https://youtube.com/playlist?list=PL6A08EB4EEFF3E91F&si=mNT-dQenkkJr_t9L">Introduction to Psychology</a></li>
-            <li><a href="https://youtube.com/playlist?list=PLUl4u3cNGP61E-vNcDV0w5xpsIBYNJDkU&si=ecOXofUqOZyXnffY">The Society of Mind</a></li>
-            <li><a href="https://youtube.com/playlist?list=PL848F2368C90DDC3D&si=ixfn5CZXAoM6K-LO">Human Behavioral Biology</a></li>
-            <li><a href="https://youtube.com/playlist?list=PL30C13C91CFFEFEA6&si=JTiWUso95y9kwOXN">Justice: What's The Right Thing To Do?</a></li>
-            <li><a href="https://www.theculturium.com/michel-de-montaigne-on-solitude/">On Solitude</a></li>
-            <li><a href="https://thedecisionlab.com/biases">List of Cognitive Biases and Heuristics</a></li>
-            <li><a href="https://www.philosophyexperiments.com/">Philosophy Experiments</a></li>
+            <li><a href="https://youtube.com/playlist?list=PL6A08EB4EEFF3E91F&amp;si=mNT-dQenkkJr_t9L">Introduction to Psychology — Prof. Paul Bloom (Yale PSYC 110)</a></li>
+            <li><a href="https://youtube.com/playlist?list=PLUl4u3cNGP61E-vNcDV0w5xpsIBYNJDkU&amp;si=ecOXofUqOZyXnffY">The Society of Mind — Prof. Marvin Minsky (MIT 6.868J)</a></li>
+            <li><a href="https://youtube.com/playlist?list=PL848F2368C90DDC3D&amp;si=ixfn5CZXAoM6K-LO">Human Behavioral Biology — Prof. Robert Sapolsky (Stanford BIO 150)</a></li>
+            <li><a href="https://youtube.com/playlist?list=PL30C13C91CFFEFEA6&amp;si=JTiWUso95y9kwOXN">Justice: What's The Right Thing To Do? — Prof. Michael Sandel (Harvard)</a></li>
+            <li><a href="https://mega.nz/file/V39kRIgD#5PLmgu5Ro7BhaeIUfk7ntDC_w0RgBk5RXjnRP1mHjt4">Thinking, Fast and Slow — Daniel Kahneman (PDF)</a></li>
+            <li><a href="https://mega.nz/file/xusgGbIZ#1y9CXTc6CMJGND6e2xiPuNXOa1_CU6HstltOfYWs38o">Meditations — Marcus Aurelius (PDF)</a></li>
+            <li><a href="https://mega.nz/file/5qNn3SpZ#x6iZB1Og-MBYxoOt0XAPJkU9O6AdLsrhXUIBVYAywpk">Letters from a Stoic — Seneca (PDF)</a></li>
+            <li><a href="https://mega.nz/file/AnNSVKAZ#MtEXF6dnZvUVTRsmEKj3Rv3mi0ZC-i49qSESGbn9SNM">Discourses and Selected Writings — Epictetus, trans. Robert Dobbin (PDF)</a></li>
+            <li><a href="https://www.theculturium.com/michel-de-montaigne-on-solitude/">On Solitude — Michel de Montaigne (The Culturium)</a></li>
+            <li><a href="https://thedecisionlab.com/biases">List of Cognitive Biases and Heuristics — The Decision Lab</a></li>
+            <li><a href="https://www.philosophyexperiments.com/">Philosophy Experiments — Interactive Thought Experiments</a></li>
         </ol>
 
-        <h2 id="business">Business, Economics & Startups</h2>
+        <h2 id="personal-development">Personal Development &amp; Habits</h2>
         <ol class="two-column-list">
-            <li><a href="https://youtube.com/playlist?list=PL8FB14A2200B87185&si=H0Cl68MtVLB1IwIC">Financial Markets</a></li>
-            <li><a href="https://www.youtube.com/playlist?list=PLQ-uHSnFig5MaafmEhFox7rO-b0RxQth-">How to Start a Startup</a></li>
-            <li><a href="https://www.youtube.com/playlist?list=PLGwmAEmjn4fmL_kCTOR-N4fXOlXvLa8dG">Business Case Studies</a></li>
-            <li><a href="https://youtube.com/playlist?list=PLGoCQBlsj_-75nQYWf-U8dDW_gutX8oL-&si=6MIYi75ZU0e2qP3t">Two by Two</a></li>
+            <li><a href="https://mega.nz/file/o6kUBRQY#A8AlNoANAD8bwR_WIRSYRM00VeTjdJCHI9VkXbo3TYQ">Atomic Habits — James Clear (PDF)</a></li>
+            <li><a href="https://mega.nz/file/Fjk10LwT#lhXmMrig6BW5VOGhO51C7qI4oWF2AnWVPeHZ9uNKMwo">How to Win Friends &amp; Influence People — Dale Carnegie (PDF)</a></li>
+            <li><a href="https://mega.nz/file/ZmUR0I6a#uGXRWHTIjG4O58LqI-HW3ZAQSSbFX3FF0TvpNzAMUCU">Don't Believe Everything You Think — Joseph Nguyen (PDF)</a></li>
         </ol>
 
-        <h2 id="essays">Master Essays & Narrative</h2>
+        <h2 id="business">Business, Economics &amp; Startups</h2>
         <ol class="two-column-list">
-            <li><a href="https://paulgraham.com/disagree.html">How to Disagree</a></li>
-            <li><a href="https://yalereview.org/article/virginia-woolf-essay-how-should-read-book">How Should One Read a Book?</a></li>
-            <li><a href="https://www.poetryfoundation.org/articles/69400/tradition-and-the-individual-talent">Tradition and the Individual Talent</a></li>
-            <li><a href="https://youtube.com/playlist?list=PLHRqg9vG6nrMv593olVJ47wqNcT8MYInY&si=zvoE5bDt1N_BRkZU">This American Life</a></li>
-            <li><a href="https://drive.google.com/file/d/1Cpqj1fqbTwhA_coqRC8KffuS5mAScnxk/view?usp=sharing">The Absolutely True Diary of a Part-Time Indian</a></li>
+            <li><a href="https://youtube.com/playlist?list=PL8FB14A2200B87185&amp;si=H0Cl68MtVLB1IwIC">Financial Markets — Prof. Robert J. Shiller (Yale ECON 252)</a></li>
+            <li><a href="https://www.youtube.com/playlist?list=PLQ-uHSnFig5MaafmEhFox7rO-b0RxQth-">How to Start a Startup — Sam Altman &amp; Y Combinator (Stanford CS183B)</a></li>
+            <li><a href="https://mega.nz/file/VnkG0RBC#1gEpPs0sOcY-UQbMa2i00nnajyTiw-7Ozl1EVeOjWbs">The Psychology of Money — Morgan Housel (PDF)</a></li>
+            <li><a href="https://www.youtube.com/playlist?list=PLGwmAEmjn4fmL_kCTOR-N4fXOlXvLa8dG">Business Case Studies — Think School</a></li>
+            <li><a href="https://youtube.com/playlist?list=PLGoCQBlsj_-75nQYWf-U8dDW_gutX8oL-&amp;si=6MIYi75ZU0e2qP3t">Two by Two — The Ken</a></li>
         </ol>
 
-        <h2 id="archives">Historical & Legal Archives</h2>
+        <h2 id="essays">Master Essays &amp; Narrative</h2>
         <ol class="two-column-list">
-            <li><a href="https://drive.google.com/file/d/1Uyla-1bQ2ge3ISrRKbff6g1OIzTCiH4d/view">Divided by Partition United by Resilience – 21 Inspirational Stories from 1947</a></li>
-            <li><a href="https://www.davidrumsey.com/">David Rumsey Historical Map Collection</a></li>
-            <li><a href="https://www.metmuseum.org/art/collection">The Met Collection</a></li>
-            <li><a href="https://www.oldbaileyonline.org/search/name">Old Bailey Online (1674–1913)</a></li>
+            <li><a href="https://paulgraham.com/disagree.html">How to Disagree — Paul Graham</a></li>
+            <li><a href="https://yalereview.org/article/virginia-woolf-essay-how-should-read-book">How Should One Read a Book? — Virginia Woolf (The Yale Review)</a></li>
+            <li><a href="https://www.poetryfoundation.org/articles/69400/tradition-and-the-individual-talent">Tradition and the Individual Talent — T.S. Eliot (Poetry Foundation)</a></li>
+            <li><a href="https://mega.nz/file/8jkXzDSZ#Liorxptq7iB5jaQRAIAA4SeHdWyEFTJ1Z2JeByHJbpY">The Dictionary of Obscure Sorrows — John Koenig (PDF)</a></li>
+            <li><a href="https://mega.nz/file/wn1CiTxL#Zy8OOut9IhqArwxwkFfqAvavOfqoAusDfj9eXlVYYh0">The Absolutely True Diary of a Part-Time Indian — Sherman Alexie (PDF)</a></li>
+            <li><a href="https://youtube.com/playlist?list=PLHRqg9vG6nrMv593olVJ47wqNcT8MYInY&amp;si=zvoE5bDt1N_BRkZU">This American Life — Full Audio Book (BookBite Insights)</a></li>
         </ol>
 
-        <h2 id="research">Research Tools & Learning Methods</h2>
+        <h2 id="archives">Historical &amp; Legal Archives</h2>
         <ol class="two-column-list">
-            <li><a href="https://books.google.com/ngrams/">Google Books Ngram Viewer</a></li>
-            <li><a href="https://guides.jstor.org/researchbasics">JSTOR Research Basics</a></li>
-            <li><a href="https://youtube.com/playlist?list=PLTp9Bu0cTGUwTDYvupbPlnQNvtXBHpF_T&si=NtCiUCJxcAWJBDBn">Evidence-Based Learning Techniques</a></li>
-            <li><a href="https://www.youtube.com/playlist?list=PLfSdLxXHrKiSAoUBh0IHubmbW9NOvgaVP">The Knowledge Project</a></li>
+            <li><a href="https://mega.nz/file/lvVEyQbT#zTSgKR_6UfeeuErW0MmH8MZZbEgv_K-OPUIMxOVeTH4">Divided by Partition, United by Resilience: 21 Inspirational Stories from 1947 — Mallika Ahluwalia (PDF)</a></li>
+            <li><a href="https://www.davidrumsey.com/">David Rumsey Historical Map Collection — Stanford Libraries</a></li>
+            <li><a href="https://www.metmuseum.org/art/collection">The Met Collection — The Metropolitan Museum of Art</a></li>
+            <li><a href="https://www.oldbaileyonline.org/search/name">Old Bailey Online (1674–1913) — Historical London Court Records</a></li>
         </ol>
 
-        <h2 id="technology">Technology & Cybersecurity</h2>
+        <h2 id="science">Science &amp; Natural History</h2>
         <ol class="two-column-list">
-            <li><a href="https://youtube.com/playlist?list=PLtN43kak3fFEEDNo0ks9QVKYfQpT2yUEo&si=59p9ugVcBlQr8SM7">Darknet Diaries</a></li>
-            <li><a href="https://www.youtube.com/playlist?list=PLrAXtmErZgOdEfD2VtObCncE4psXYAcpq">AMA & Scientific Reflections</a></li>
+            <li><a href="https://mega.nz/file/gq8zzJwA#kqVC9L1oU2E5nCl5fyaDFNwTEzTELL8nPl4jFdV2b_Q">Sapiens: A Brief History of Humankind — Yuval Noah Harari (PDF)</a></li>
+            <li><a href="https://mega.nz/file/xqM22Q7J#fcSmjrErtD7fXEdVz2Co6LyVSCexy5lt4fHHp5caVXU">Chemistry Essentials for Dummies — John T. Moore (PDF)</a></li>
+        </ol>
+
+        <h2 id="research">Research Tools &amp; Learning Methods</h2>
+        <ol class="two-column-list">
+            <li><a href="https://books.google.com/ngrams/">Google Books Ngram Viewer — Google &amp; Harvard</a></li>
+            <li><a href="https://guides.jstor.org/researchbasics">JSTOR Research Basics — Open Academic Research Course</a></li>
+            <li><a href="https://mega.nz/file/Z6siQbBR#Zg_nMPfX2blvkwjHR8dY-Re9ym1tDU3-VoYy-TBw2s4">Learning How to Learn — Barbara Oakley (PDF)</a></li>
+            <li><a href="https://mega.nz/file/Zrki1T5S#9ndOj_MPAfoxyrN1Vz5w6s-_rRJRbzt5kie3k9dIdzA">Super Thinking: The Big Book of Mental Models — Gabriel Weinberg &amp; Lauren McCann (PDF)</a></li>
+            <li><a href="https://youtube.com/playlist?list=PLTp9Bu0cTGUwTDYvupbPlnQNvtXBHpF_T&amp;si=NtCiUCJxcAWJBDBn">Learning Techniques &amp; Study Tips — Sprouts</a></li>
+            <li><a href="https://www.youtube.com/playlist?list=PLfSdLxXHrKiSAoUBh0IHubmbW9NOvgaVP">The Knowledge Project — Shane Parrish (Farnam Street)</a></li>
+        </ol>
+
+        <h2 id="spirituality">Spirituality &amp; Sacred Texts</h2>
+        <ol class="two-column-list">
+            <li><a href="https://mega.nz/file/h3Fj0JDJ#1MyPpFPPPfNWXI8GXHDoYnS598j_Q2LWW09f4SibFXg">Shrimad Bhagwat Geeta Yatharoop (English) — A. C. Bhaktivedanta Swami Prabhupada (PDF)</a></li>
+            <li><a href="https://mega.nz/file/YnkA3I7b#GCnYr_v0Fj1j9Guk6rt9komONXAUcZMCkwzIPBVxwxA">Shrimad Bhagwat Geeta Yatharoop (Hindi) — A. C. Bhaktivedanta Swami Prabhupada (PDF)</a></li>
+        </ol>
+
+        <h2 id="technology">Technology &amp; Cybersecurity</h2>
+        <ol class="two-column-list">
+            <li><a href="https://youtube.com/playlist?list=PLtN43kak3fFEEDNo0ks9QVKYfQpT2yUEo&amp;si=59p9ugVcBlQr8SM7">Darknet Diaries — Jack Rhysider</a></li>
+            <li><a href="https://www.youtube.com/playlist?list=PLrAXtmErZgOdEfD2VtObCncE4psXYAcpq">Ask Me Anything (AMA) &amp; Scientific Reflections — Lex Fridman</a></li>
         </ol>
     </main>
 
-    <!-- EMPTY STATE -->
-    <div id="empty-state" class="empty-results" style="display: none;">
-        <p>No resources found matching your search.</p>
-        <button id="reset-search-btn" class="btn-reset">Clear Search</button>
-    </div>
-
-    <!-- Script to open external links in a new tab & search functionality -->
+    <!-- Script to open external links in a new tab & render resources -->
     <script>
         const CATEGORIES = [
             { id: "philosophy", title: "Philosophy & Cognitive Science" },
+            { id: "personal-development", title: "Personal Development & Habits" },
             { id: "business", title: "Business, Economics & Startups" },
             { id: "essays", title: "Master Essays & Narrative" },
             { id: "archives", title: "Historical & Legal Archives" },
+            { id: "science", title: "Science & Natural History" },
             { id: "research", title: "Research Tools & Learning Methods" },
+            { id: "spirituality", title: "Spirituality & Sacred Texts" },
             { id: "technology", title: "Technology & Cybersecurity" }
         ];
 
@@ -447,7 +389,7 @@
             {
                 id: "yale-psychology",
                 category: "philosophy",
-                title: "Introduction to Psychology",
+                title: "Introduction to Psychology — Prof. Paul Bloom (Yale PSYC 110)",
                 creator: "Prof. Paul Bloom",
                 source: "Yale University",
                 code: "PSYC 110",
@@ -457,17 +399,17 @@
             {
                 id: "mit-society-of-mind",
                 category: "philosophy",
-                title: "The Society of Mind",
+                title: "The Society of Mind — Prof. Marvin Minsky (MIT 6.868J)",
                 creator: "Prof. Marvin Minsky",
                 source: "MIT OpenCourseWare",
                 code: "6.868J",
-                scope: "Full Course",
+                scope: "13 Lectures",
                 url: "https://youtube.com/playlist?list=PLUl4u3cNGP61E-vNcDV0w5xpsIBYNJDkU&si=ecOXofUqOZyXnffY"
             },
             {
                 id: "stanford-human-behavioral-biology",
                 category: "philosophy",
-                title: "Human Behavioral Biology",
+                title: "Human Behavioral Biology — Prof. Robert Sapolsky (Stanford BIO 150)",
                 creator: "Prof. Robert Sapolsky",
                 source: "Stanford University",
                 code: "BIO 150",
@@ -477,7 +419,7 @@
             {
                 id: "harvard-justice",
                 category: "philosophy",
-                title: "Justice: What's The Right Thing To Do?",
+                title: "Justice: What's The Right Thing To Do? — Prof. Michael Sandel (Harvard)",
                 creator: "Prof. Michael Sandel",
                 source: "Harvard University",
                 code: "PHIL 101",
@@ -485,9 +427,49 @@
                 url: "https://youtube.com/playlist?list=PL30C13C91CFFEFEA6&si=JTiWUso95y9kwOXN"
             },
             {
+                id: "kahneman-thinking-fast-and-slow",
+                category: "philosophy",
+                title: "Thinking, Fast and Slow — Daniel Kahneman (PDF)",
+                creator: "Daniel Kahneman",
+                source: "Farrar, Straus and Giroux",
+                code: "COGNITIVE SCIENCE",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/V39kRIgD#5PLmgu5Ro7BhaeIUfk7ntDC_w0RgBk5RXjnRP1mHjt4"
+            },
+            {
+                id: "marcus-aurelius-meditations",
+                category: "philosophy",
+                title: "Meditations — Marcus Aurelius (PDF)",
+                creator: "Marcus Aurelius",
+                source: "Stoic Philosophy",
+                code: "STOICISM",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/xusgGbIZ#1y9CXTc6CMJGND6e2xiPuNXOa1_CU6HstltOfYWs38o"
+            },
+            {
+                id: "seneca-letters-from-a-stoic",
+                category: "philosophy",
+                title: "Letters from a Stoic — Seneca (PDF)",
+                creator: "Lucius Annaeus Seneca",
+                source: "Stoic Philosophy",
+                code: "STOICISM",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/5qNn3SpZ#x6iZB1Og-MBYxoOt0XAPJkU9O6AdLsrhXUIBVYAywpk"
+            },
+            {
+                id: "epictetus-discourses-dobbin",
+                category: "philosophy",
+                title: "Discourses and Selected Writings — Epictetus, trans. Robert Dobbin (PDF)",
+                creator: "Epictetus (trans. Robert Dobbin)",
+                source: "Penguin Classics",
+                code: "STOICISM",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/AnNSVKAZ#MtEXF6dnZvUVTRsmEKj3Rv3mi0ZC-i49qSESGbn9SNM"
+            },
+            {
                 id: "montaigne-on-solitude",
                 category: "philosophy",
-                title: "On Solitude",
+                title: "On Solitude — Michel de Montaigne (The Culturium)",
                 creator: "Michel de Montaigne",
                 source: "The Culturium / Essais",
                 code: "ESSAIS (1580)",
@@ -497,7 +479,7 @@
             {
                 id: "the-decision-lab-biases",
                 category: "philosophy",
-                title: "List of Cognitive Biases and Heuristics",
+                title: "List of Cognitive Biases and Heuristics — The Decision Lab",
                 creator: "The Decision Lab",
                 source: "The Decision Lab",
                 code: "BEHAVIORAL SCIENCE",
@@ -507,7 +489,7 @@
             {
                 id: "philosophy-experiments",
                 category: "philosophy",
-                title: "Philosophy Experiments",
+                title: "Philosophy Experiments — Interactive Thought Experiments",
                 creator: "Philosophy Experiments",
                 source: "Philosophy Experiments",
                 code: "THOUGHT EXPERIMENTS",
@@ -515,11 +497,43 @@
                 url: "https://www.philosophyexperiments.com/"
             },
 
-            // 2. Business, Economics & Startups
+            // 2. Personal Development & Habits
+            {
+                id: "atomic-habits-james-clear",
+                category: "personal-development",
+                title: "Atomic Habits — James Clear (PDF)",
+                creator: "James Clear",
+                source: "Avery / Penguin",
+                code: "HABITS & SYSTEMS",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/o6kUBRQY#A8AlNoANAD8bwR_WIRSYRM00VeTjdJCHI9VkXbo3TYQ"
+            },
+            {
+                id: "how-to-win-friends-carnegie",
+                category: "personal-development",
+                title: "How to Win Friends & Influence People — Dale Carnegie (PDF)",
+                creator: "Dale Carnegie",
+                source: "Simon & Schuster",
+                code: "COMMUNICATION",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/Fjk10LwT#lhXmMrig6BW5VOGhO51C7qI4oWF2AnWVPeHZ9uNKMwo"
+            },
+            {
+                id: "dont-believe-everything-you-think",
+                category: "personal-development",
+                title: "Don't Believe Everything You Think — Joseph Nguyen (PDF)",
+                creator: "Joseph Nguyen",
+                source: "Mindset & Well-Being",
+                code: "MINDSET",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/ZmUR0I6a#uGXRWHTIjG4O58LqI-HW3ZAQSSbFX3FF0TvpNzAMUCU"
+            },
+
+            // 3. Business, Economics & Startups
             {
                 id: "yale-financial-markets",
                 category: "business",
-                title: "Financial Markets",
+                title: "Financial Markets — Prof. Robert J. Shiller (Yale ECON 252)",
                 creator: "Prof. Robert J. Shiller",
                 source: "Yale University",
                 code: "ECON 252",
@@ -529,7 +543,7 @@
             {
                 id: "yc-how-to-start-a-startup",
                 category: "business",
-                title: "How to Start a Startup",
+                title: "How to Start a Startup — Sam Altman & Y Combinator (Stanford CS183B)",
                 creator: "Sam Altman & Y Combinator",
                 source: "Stanford University",
                 code: "CS183B",
@@ -537,9 +551,19 @@
                 url: "https://www.youtube.com/playlist?list=PLQ-uHSnFig5MaafmEhFox7rO-b0RxQth-"
             },
             {
+                id: "psychology-of-money-housel",
+                category: "business",
+                title: "The Psychology of Money — Morgan Housel (PDF)",
+                creator: "Morgan Housel",
+                source: "Harriman House",
+                code: "BEHAVIORAL FINANCE",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/VnkG0RBC#1gEpPs0sOcY-UQbMa2i00nnajyTiw-7Ozl1EVeOjWbs"
+            },
+            {
                 id: "think-school-case-studies",
                 category: "business",
-                title: "Business Case Studies",
+                title: "Business Case Studies — Think School",
                 creator: "Think School",
                 source: "Think School",
                 code: "CASE STUDIES",
@@ -549,7 +573,7 @@
             {
                 id: "the-ken-two-by-two",
                 category: "business",
-                title: "Two by Two",
+                title: "Two by Two — The Ken",
                 creator: "The Ken",
                 source: "The Ken Media",
                 code: "PODCAST",
@@ -557,21 +581,21 @@
                 url: "https://youtube.com/playlist?list=PLGoCQBlsj_-75nQYWf-U8dDW_gutX8oL-&si=6MIYi75ZU0e2qP3t"
             },
 
-            // 3. Master Essays & Narrative
+            // 4. Master Essays & Narrative
             {
                 id: "paul-graham-how-to-disagree",
                 category: "essays",
-                title: "How to Disagree",
+                title: "How to Disagree — Paul Graham",
                 creator: "Paul Graham",
-                source: "Paul Graham",
+                source: "paulgraham.com",
                 code: "ESSAY (2008)",
-                scope: "15 min read",
+                scope: "Essay",
                 url: "https://paulgraham.com/disagree.html"
             },
             {
                 id: "virginia-woolf-how-to-read-a-book",
                 category: "essays",
-                title: "How Should One Read a Book?",
+                title: "How Should One Read a Book? — Virginia Woolf (The Yale Review)",
                 creator: "Virginia Woolf",
                 source: "The Yale Review",
                 code: "ARCHIVE ESSAY",
@@ -581,7 +605,7 @@
             {
                 id: "ts-eliot-tradition",
                 category: "essays",
-                title: "Tradition and the Individual Talent",
+                title: "Tradition and the Individual Talent — T.S. Eliot (Poetry Foundation)",
                 creator: "T.S. Eliot",
                 source: "Poetry Foundation",
                 code: "CRITICISM (1919)",
@@ -589,83 +613,115 @@
                 url: "https://www.poetryfoundation.org/articles/69400/tradition-and-the-individual-talent"
             },
             {
-                id: "this-american-life",
+                id: "dictionary-of-obscure-sorrows",
                 category: "essays",
-                title: "This American Life",
-                creator: "Ira Glass",
-                source: "WBEZ Chicago",
-                code: "AUDIO JOURNALISM",
-                scope: "Audio Series",
-                url: "https://youtube.com/playlist?list=PLHRqg9vG6nrMv593olVJ47wqNcT8MYInY&si=zvoE5bDt1N_BRkZU"
+                title: "The Dictionary of Obscure Sorrows — John Koenig (PDF)",
+                creator: "John Koenig",
+                source: "Simon & Schuster",
+                code: "LEXICON & PROSE",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/8jkXzDSZ#Liorxptq7iB5jaQRAIAA4SeHdWyEFTJ1Z2JeByHJbpY"
             },
             {
                 id: "true-diary-part-time-indian",
                 category: "essays",
-                title: "The Absolutely True Diary of a Part-Time Indian",
+                title: "The Absolutely True Diary of a Part-Time Indian — Sherman Alexie (PDF)",
                 creator: "Sherman Alexie",
                 source: "Little, Brown and Company",
                 code: "NARRATIVE NOVEL",
-                scope: "Full Document",
-                url: "https://drive.google.com/file/d/1Cpqj1fqbTwhA_coqRC8KffuS5mAScnxk/view?usp=sharing"
+                scope: "PDF Book",
+                url: "https://mega.nz/file/wn1CiTxL#Zy8OOut9IhqArwxwkFfqAvavOfqoAusDfj9eXlVYYh0"
+            },
+            {
+                id: "this-american-life",
+                category: "essays",
+                title: "This American Life — Full Audio Book (BookBite Insights)",
+                creator: "BookBite Insights",
+                source: "YouTube Audio Series",
+                code: "AUDIO SERIES",
+                scope: "Audio Playlist",
+                url: "https://youtube.com/playlist?list=PLHRqg9vG6nrMv593olVJ47wqNcT8MYInY&si=zvoE5bDt1N_BRkZU"
             },
 
-            // 4. Historical & Legal Archives
+            // 5. Historical & Legal Archives
             {
                 id: "divided-by-partition-resilience",
                 category: "archives",
-                title: "Divided by Partition United by Resilience – 21 Inspirational Stories from 1947",
+                title: "Divided by Partition, United by Resilience: 21 Inspirational Stories from 1947 — Mallika Ahluwalia (PDF)",
                 creator: "Mallika Ahluwalia",
                 source: "Rupa Publications",
                 code: "ORAL HISTORY (1947)",
-                scope: "21 Stories",
-                url: "https://drive.google.com/file/d/1Uyla-1bQ2ge3ISrRKbff6g1OIzTCiH4d/view"
+                scope: "PDF Book",
+                url: "https://mega.nz/file/lvVEyQbT#zTSgKR_6UfeeuErW0MmH8MZZbEgv_K-OPUIMxOVeTH4"
             },
             {
                 id: "david-rumsey-maps",
                 category: "archives",
-                title: "David Rumsey Historical Map Collection",
+                title: "David Rumsey Historical Map Collection — Stanford Libraries",
                 creator: "David Rumsey",
                 source: "Stanford Libraries",
                 code: "CARTOGRAPHY",
-                scope: "130,000+ Maps",
+                scope: "Historical Maps",
                 url: "https://www.davidrumsey.com/"
             },
             {
                 id: "met-museum-collection",
                 category: "archives",
-                title: "The Met Collection",
-                creator: "Curatorial Staff",
+                title: "The Met Collection — The Metropolitan Museum of Art",
+                creator: "The Metropolitan Museum of Art",
                 source: "The Met (NYC)",
                 code: "OPEN ACCESS",
-                scope: "490,000+ Artworks",
+                scope: "Art Archive",
                 url: "https://www.metmuseum.org/art/collection"
             },
             {
                 id: "old-bailey-proceedings",
                 category: "archives",
-                title: "Old Bailey Online (1674–1913)",
+                title: "Old Bailey Online (1674–1913) — Historical London Court Records",
                 creator: "Univ. of Sheffield & Hertfordshire",
                 source: "Historical Court Records",
-                code: "197,745 TRIALS",
+                code: "COURT ARCHIVE",
                 scope: "Full Database",
                 url: "https://www.oldbaileyonline.org/search/name"
             },
 
-            // 5. Research Tools & Learning Methods
+            // 6. Science & Natural History
+            {
+                id: "sapiens-harari",
+                category: "science",
+                title: "Sapiens: A Brief History of Humankind — Yuval Noah Harari (PDF)",
+                creator: "Yuval Noah Harari",
+                source: "Harper / Vintage",
+                code: "BIG HISTORY",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/gq8zzJwA#kqVC9L1oU2E5nCl5fyaDFNwTEzTELL8nPl4jFdV2b_Q"
+            },
+            {
+                id: "chemistry-essentials-for-dummies",
+                category: "science",
+                title: "Chemistry Essentials for Dummies — John T. Moore (PDF)",
+                creator: "John T. Moore",
+                source: "Wiley / For Dummies",
+                code: "CHEMISTRY",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/xqM22Q7J#fcSmjrErtD7fXEdVz2Co6LyVSCexy5lt4fHHp5caVXU"
+            },
+
+            // 7. Research Tools & Learning Methods
             {
                 id: "google-ngram-viewer",
                 category: "research",
-                title: "Google Books Ngram Viewer",
+                title: "Google Books Ngram Viewer — Google & Harvard",
                 creator: "Google & Harvard",
                 source: "Cultural Observatory",
                 code: "CULTUROMICS",
-                scope: "8M+ Books",
+                scope: "Research Tool",
                 url: "https://books.google.com/ngrams/"
             },
             {
                 id: "jstor-research-basics",
                 category: "research",
-                title: "JSTOR Research Basics",
+                title: "JSTOR Research Basics — Open Academic Research Course",
                 creator: "JSTOR / ITHAKA",
                 source: "LibGuides at JSTOR",
                 code: "COURSE",
@@ -673,19 +729,39 @@
                 url: "https://guides.jstor.org/researchbasics"
             },
             {
-                id: "study-skills-learning-techniques",
+                id: "learning-how-to-learn-oakley",
                 category: "research",
-                title: "Evidence-Based Learning Techniques",
-                creator: "Cognitive Science Lab",
-                source: "Meta-Learning Lab",
-                code: "TUTORIALS",
-                scope: "Study Protocols",
+                title: "Learning How to Learn — Barbara Oakley (PDF)",
+                creator: "Barbara Oakley, Terrence Sejnowski & Alistair McConville",
+                source: "TarcherPerigee",
+                code: "META-LEARNING",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/Z6siQbBR#Zg_nMPfX2blvkwjHR8dY-Re9ym1tDU3-VoYy-TBw2s4"
+            },
+            {
+                id: "super-thinking-mental-models",
+                category: "research",
+                title: "Super Thinking: The Big Book of Mental Models — Gabriel Weinberg & Lauren McCann (PDF)",
+                creator: "Gabriel Weinberg & Lauren McCann",
+                source: "Portfolio / Penguin",
+                code: "MENTAL MODELS",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/Zrki1T5S#9ndOj_MPAfoxyrN1Vz5w6s-_rRJRbzt5kie3k9dIdzA"
+            },
+            {
+                id: "sprouts-learning-techniques",
+                category: "research",
+                title: "Learning Techniques & Study Tips — Sprouts",
+                creator: "Sprouts",
+                source: "Sprouts Educational Videos",
+                code: "STUDY SKILLS",
+                scope: "19 Videos",
                 url: "https://youtube.com/playlist?list=PLTp9Bu0cTGUwTDYvupbPlnQNvtXBHpF_T&si=NtCiUCJxcAWJBDBn"
             },
             {
                 id: "farnam-street-knowledge-project",
                 category: "research",
-                title: "The Knowledge Project",
+                title: "The Knowledge Project — Shane Parrish (Farnam Street)",
                 creator: "Shane Parrish",
                 source: "Farnam Street",
                 code: "DECISION MAKING",
@@ -693,13 +769,35 @@
                 url: "https://www.youtube.com/playlist?list=PLfSdLxXHrKiSAoUBh0IHubmbW9NOvgaVP"
             },
 
-            // 6. Technology & Cybersecurity
+            // 8. Spirituality & Sacred Texts
+            {
+                id: "bhagwat-geeta-yatharoop-english",
+                category: "spirituality",
+                title: "Shrimad Bhagwat Geeta Yatharoop (English) — A. C. Bhaktivedanta Swami Prabhupada (PDF)",
+                creator: "A. C. Bhaktivedanta Swami Prabhupada",
+                source: "Bhaktivedanta Book Trust",
+                code: "SACRED TEXT",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/h3Fj0JDJ#1MyPpFPPPfNWXI8GXHDoYnS598j_Q2LWW09f4SibFXg"
+            },
+            {
+                id: "bhagwat-geeta-yatharoop-hindi",
+                category: "spirituality",
+                title: "Shrimad Bhagwat Geeta Yatharoop (Hindi) — A. C. Bhaktivedanta Swami Prabhupada (PDF)",
+                creator: "A. C. Bhaktivedanta Swami Prabhupada",
+                source: "Bhaktivedanta Book Trust",
+                code: "SACRED TEXT",
+                scope: "PDF Book",
+                url: "https://mega.nz/file/YnkA3I7b#GCnYr_v0Fj1j9Guk6rt9komONXAUcZMCkwzIPBVxwxA"
+            },
+
+            // 9. Technology & Cybersecurity
             {
                 id: "darknet-diaries",
                 category: "technology",
-                title: "Darknet Diaries",
+                title: "Darknet Diaries — Jack Rhysider",
                 creator: "Jack Rhysider",
-                source: "Jack Rhysider",
+                source: "Darknet Diaries",
                 code: "CYBERSECURITY",
                 scope: "Audio Series",
                 url: "https://youtube.com/playlist?list=PLtN43kak3fFEEDNo0ks9QVKYfQpT2yUEo&si=59p9ugVcBlQr8SM7"
@@ -707,11 +805,11 @@
             {
                 id: "lex-fridman-ama",
                 category: "technology",
-                title: "AMA & Scientific Reflections",
+                title: "Ask Me Anything (AMA) & Scientific Reflections — Lex Fridman",
                 creator: "Lex Fridman",
-                source: "Independent / MIT",
+                source: "Lex Fridman Podcast",
                 code: "AI & ROBOTICS",
-                scope: "Conversations",
+                scope: "7 Videos",
                 url: "https://www.youtube.com/playlist?list=PLrAXtmErZgOdEfD2VtObCncE4psXYAcpq"
             }
         ];
@@ -726,38 +824,29 @@
             });
         }
 
-        setupExternalLinks();
-
-        // Search logic
-        const searchInput = document.getElementById('search-input');
-        const searchClearBtn = document.getElementById('search-clear-btn');
+        const tocList = document.getElementById('toc-list');
         const sectionsContainer = document.getElementById('sections-container');
-        const tocContainer = document.getElementById('toc-container');
-        const emptyState = document.getElementById('empty-state');
-        const resetSearchBtn = document.getElementById('reset-search-btn');
 
-        let currentSearch = '';
-        let searchTimer = null;
+        function renderToc() {
+            tocList.innerHTML = '';
+            CATEGORIES.forEach(cat => {
+                const hasItems = RESOURCES.some(item => item.category === cat.id);
+                if (!hasItems) return;
+                const li = document.createElement('li');
+                const a = document.createElement('a');
+                a.href = `#${cat.id}`;
+                a.textContent = cat.title;
+                li.appendChild(a);
+                tocList.appendChild(li);
+            });
+        }
 
         function renderSections() {
             sectionsContainer.innerHTML = '';
-            let totalVisible = 0;
 
             CATEGORIES.forEach(cat => {
-                const items = RESOURCES.filter(item => {
-                    if (item.category !== cat.id) return false;
-                    if (currentSearch) {
-                        const q = currentSearch;
-                        return item.title.toLowerCase().includes(q) ||
-                               (item.creator && item.creator.toLowerCase().includes(q)) ||
-                               (item.source && item.source.toLowerCase().includes(q)) ||
-                               (item.code && item.code.toLowerCase().includes(q));
-                    }
-                    return true;
-                });
-
+                const items = RESOURCES.filter(item => item.category === cat.id);
                 if (items.length === 0) return;
-                totalVisible += items.length;
 
                 const h2 = document.createElement('h2');
                 h2.id = cat.id;
@@ -782,50 +871,11 @@
 
                 sectionsContainer.appendChild(ol);
             });
-
-            if (totalVisible === 0) {
-                emptyState.style.display = 'block';
-                tocContainer.style.display = 'none';
-            } else {
-                emptyState.style.display = 'none';
-                tocContainer.style.display = currentSearch ? 'none' : 'block';
-            }
         }
 
-        searchInput.addEventListener('input', (e) => {
-            clearTimeout(searchTimer);
-            searchTimer = setTimeout(() => {
-                currentSearch = e.target.value.trim().toLowerCase();
-                searchClearBtn.style.display = currentSearch ? 'inline-block' : 'none';
-                renderSections();
-            }, 120);
-        });
-
-        searchClearBtn.addEventListener('click', () => {
-            searchInput.value = '';
-            currentSearch = '';
-            searchClearBtn.style.display = 'none';
-            renderSections();
-            searchInput.focus();
-        });
-
-        resetSearchBtn.addEventListener('click', () => {
-            searchInput.value = '';
-            currentSearch = '';
-            searchClearBtn.style.display = 'none';
-            renderSections();
-        });
-
-        window.addEventListener('keydown', (e) => {
-            if (e.target.tagName === 'INPUT') {
-                if (e.key === 'Escape') searchInput.blur();
-                return;
-            }
-            if (e.key === '/') {
-                e.preventDefault();
-                searchInput.focus();
-            }
-        });
+        renderToc();
+        renderSections();
+        setupExternalLinks();
     </script>
 </body>
 
